@@ -1,4 +1,4 @@
-- 👋 Hi, I’m Bonface
+- 👋 Hello, I’m Gakingo
 - 👀 I’m interested in Python and Web development
 - ✅ I have good experience in back-end web development using Django and FastAPI.
 - 🌱 I’m currently learning Machine Learning.
